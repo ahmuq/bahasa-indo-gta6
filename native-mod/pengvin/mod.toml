@@ -1,0 +1,7 @@
+name = "IndoMod"
+version = "0.2.1"
+author = "ahmuq"
+description = "Terjemahan Bahasa Indonesia untuk teks GTA VI (kamus indonesia.tsv). Bisa diaktifkan/nonaktifkan langsung dari Settings dan tidak menulis apa pun ke folder game."
+library = "indomod.so"
+enabled = false
+abi = "1.4"
